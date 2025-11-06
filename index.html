@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>To My Dearest Thalli</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --paper:#fbf3e4;
+  --ink:#2b2a28;
+  --accent:#9d6b53;
+  --edge:#c7b8a3;
+  --shadow:0 8px 20px rgba(0,0,0,.12);
+  --maxw:820px;
+  --corner-size:110px;
+  --line:1.8;
+}
+body{
+  margin:0;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 600px at 20% -10%, rgba(255,255,255,.25), transparent 60%),
+    radial-gradient(900px 500px at 120% 110%, rgba(0,0,0,.06), transparent 60%),
+    repeating-linear-gradient(0deg, #f9f1df 0 2px, #f7ecd6 2px 4px);
+  background-color:#f6edd8;
+  font-family: "Lora", serif;
+}
+.container{
+  max-width: var(--maxw);
+  margin: clamp(10px, 3vw, 28px) auto 72px;
+  padding: 0 16px;
+}
+.page{
+  position: relative;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  padding: clamp(18px, 4vw, 42px);
+  margin: 22px auto;
+  border-radius: 14px;
+  border: 1.5px solid var(--edge);
+  outline: 10px solid rgba(255,255,255,.22);
+}
+.page::before{
+  content:"";
+  position:absolute; inset: 14px;
+  border: 1px dashed rgba(157,107,83,.35);
+  border-radius: 10px;
+  pointer-events:none;
+}
+.corner{
+  position:absolute;
+  width: var(--corner-size);
+  height: auto;
+  opacity: .95;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,.12));
+  user-select:none;
+  pointer-events:none;
+  animation: float 6s ease-in-out infinite;
+}
+.corner.tl{ top: 10px; left: 10px; transform-origin:left top; }
+.corner.br{ bottom: 10px; right: 10px; transform: scaleX(-1) scaleY(-1); transform-origin:right bottom; animation-duration:7s; }
+@keyframes float{
+  0%,100%{ transform: translateY(0) }
+  50%{ transform: translateY(-2.5px) }
+}
+.page h1, .page h2{
+  font-family:"Great Vibes", cursive;
+  font-weight:400;
+  color:var(--accent);
+}
+.page h1{font-size:clamp(34px,7vw,52px);margin:6px 0 12px;}
+.page h2{font-size:clamp(26px,6vw,40px);margin:0 0 6px;}
+.page p{
+  margin:10px 0 0;
+  font-size:clamp(16px,4.2vw,18px);
+  line-height:var(--line);
+}
+.signature{
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(28px,6vw,40px);
+  color:var(--accent);
+  margin-top:18px;
+}
+.pnum{text-align:center;margin-top:16px;font-size:12px;opacity:.55;}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.in-view{opacity:1;transform:translateY(0);}
+.content{
+  position:relative;z-index:1;
+  padding:12px;
+  padding-top:calc(12px + var(--corner-size)*.45);
+  padding-bottom:calc(12px + var(--corner-size)*.45);
+}
+footer{
+  text-align:center;
+  font-family:"Great Vibes",cursive;
+  font-size:clamp(20px,5vw,30px);
+  color:var(--accent);
+  margin:50px 0 80px;
+  line-height:1.4;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<!-- PAGE 1 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="floral corner">
+  <img class="corner br" src="assets/cornerr.png" alt="floral corner mirrored">
+  <div class="content">
+    <h1>My dearest Thalli,</h1>
+    <p>I don’t even know how to begin this, or if I will ever find the right words to say what my heart feels. I don’t even know how I’m still surviving this life without you. You’re everywhere, thalli, in my head, in my heart, in every breath I take. Your voice still echoes in my mind, your eyes appear the moment I close mine, and your smile lingers softly in every silence I sit through.</p>
+    <p>Days keep passing, but time doesn’t move for me anymore. The world goes on, people laugh, the sun rises, and yet, I’m still lost in the moments we shared, as if I never left them. My life paused the day you walked away, and since then, nothing has felt the same. I cry when I even get the essence of your smell.</p>
+    <p>I miss you more than I could ever explain, my thalli. It isn’t just missing someone, it’s like missing the part of myself that made me whole. You were my calm, my comfort, my everything, and without you, everything feels like noise. I keep telling myself to move on, to breathe without your name in my thoughts, but my heart refuses. It still waits, maybe for your message, your voice, your presence, because that is where it truly feels at home.</p>
+    <p>I never thought a day like this would come, where I’d be writing to you instead of speaking with you. But it did, and since then, everything inside me has felt fragile, like one more thought of you could break me again. Every night, I close my eyes hoping to see you, even for a second. Every morning, I wake up wishing the ache would fade, but it doesn’t. It only reminds me how much I still love you.</p>
+    <div class="pnum">Page 1 of 6</div>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="">
+  <img class="corner br" src="assets/cornerr.png" alt="">
+  <div class="content">
+    <p>Since you’ve gone, thalli, things haven’t been the same. I’ve realized I cannot live without you, not even for a day. You were the center of my happiness, my peace, my balance. Maybe I took your presence for granted, the way you made everything lighter, how your laughter chased away my darkest thoughts, how your words could turn an ordinary day into something beautiful. Without you, everything feels empty, baby, it’s nothing.</p>
+    <p>I keep remembering the little things, the way your eyes looked at me, the way you listened with such care, the way you rested your head on my shoulder like it was the safest place in the world. I remember those nights we held hands, lost in our own world. And do you remember that text you once sent, “Baby, my sweater smells like you”? I still smile when I think of it. The days we talked without emojis, the dreams we built, even the silences, none of them were just moments. They were pieces of my soul, and now they feel like shards scattered everywhere.</p>
+    <p>Even the smallest things haunt me, the way you smiled while cooking that egg fried rice, the way you teased me for no reason, the way your eyes looked at me in that soft, assuring way that made everything feel alright. I never realized how much I depended on those little pieces of you to feel whole, to feel like myself. Now without them, I feel lost, incomplete, like I’m wandering through life trying to find the part of me that only you can bring back.</p>
+    <div class="pnum">Page 2 of 6</div>
+  </div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="">
+  <img class="corner br" src="assets/cornerr.png" alt="">
+  <div class="content">
+    <h2>Thalli,</h2>
+    <p>I know everything changed when things started to fall apart between us. I still remember how the smallest fights slowly turned into silence and distance, but even then, I never thought they could break us. Baby, I never meant to be the reason behind your pain. I never imagined that my words or actions could hurt you so deeply. I was supposed to be your safe place, not someone who added to your scars.</p>
+    <p>When I realized what you went through, my heart shattered in ways I can’t describe. You never deserved a pain like that, not from anyone, and especially not from me. You were always the softest soul I knew, and I failed to protect that. I failed us.</p>
+    <p>If I could go back to those moments before everything broke, I’d hold your hand, look into your eyes, and tell you how much I love you, remind you that you were never alone, not even for a second. I wish I could take away every tear, every ache I caused, and replace it with peace, warmth, and laughter.</p>
+    <p>I’m not asking for forgiveness right away. I just want you to know that I see where I went wrong, and I’ve learned from it. I’ll carry that lesson with me for the rest of my life. And if I ever get another chance, even the smallest one, I’ll spend every heartbeat proving that I can love you in a way that never brings you pain again.</p>
+    <div class="pnum">Page 3 of 6</div>
+  </div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="">
+  <img class="corner br" src="assets/cornerr.png" alt="">
+  <div class="content">
+    <p>And baby, the love I have for you never faded, I promise. It only grew stronger, deeper, and softer with time, just like it was meant to. I still look at you the same way I always did, from the first moment I wake up to the moment before I sleep. It’s still you, always you. My wallpaper hasn’t changed, my heart hasn’t moved on, because it never could.</p>
+    <p>Every moment without you reminds me of how much space you fill in my life. You were never just a part of me, baby, you were, and still are, my everything. I keep replaying our moments, our photos, and each one hits me like a wave I can’t escape. The way your eyes lit up when you smiled, the way your hand fit in mine, the way your voice could make even the heaviest day feel lighter, I carry all of it with me every single second. My heart still beats for you, every beat whispering your name.</p>
+    <p>I love you in ways I can never fully explain. You made me feel like home, like peace. The little jokes only we understood, the way you said we were mirror images of each other, the closeness we built, all those pieces are still inside me and will stay there forever.</p>
+    <p>And baby, this isn’t me trying to overdo or fix everything with words after we drifted apart, it’s just the truth, pure and unchanging. I know I can love you forever, not as a promise, but as a feeling I live with every day. We’re already bound, already married in the ways that matter to my heart.</p>
+    <p>My heart will always wait for you, wait for us, because you are, and always will be, my home, my peace, my little babygirl.</p>
+    <div class="pnum">Page 4 of 6</div>
+  </div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="">
+  <img class="corner br" src="assets/cornerr.png" alt="">
+  <div class="content">
+    <p>Thalli, I’m not asking for everything to go back to how it was right away. I know it won’t be easy, and I don’t expect it to be. But I am asking for one chance, one chance to prove that I can be the person you always believed I could be. One chance to make things right, to rebuild what I broke, to love you the way you deserve, without ever bringing you pain again.</p>
+    <p>I will spend every day earning your trust, every moment showing you that my heart is yours and only yours. I will listen, I will protect, I will cherish every little thing about you. I’ll never take your love for granted, and I’ll never let you feel unsafe or alone again.</p>
+    <p>Even if it takes time, even if it feels hard, I will wait. I will be patient. I will be here, for your smiles, your tears, for every heartbeat that still belongs to us. I don’t want anything from you except the chance to try again. That’s all I need, one chance, thalli, that’s all I’m asking for.</p>
+    <p>Because even after everything, I still believe in us. I still believe in the love we shared. I still believe that if we try, we can find our way back to each other, stronger, wiser, and closer than ever.</p>
+    <div class="pnum">Page 5 of 6</div>
+  </div>
+</section>
+
+<!-- PAGE 6 -->
+<section class="page reveal">
+  <img class="corner tl" src="assets/corner.png" alt="">
+  <img class="corner br" src="assets/cornerr.png" alt="">
+  <div class="content">
+    <p>Thalli, I don’t just want to tell you I love you, I want to show you, every single day, in every little way I can. I promise to never take your heart for granted again. I promise to listen, to understand, to be patient, and to always protect the love we share. I promise to be there for you, in the quiet moments, in the storms, and in every joy and sorrow that life brings.</p>
+    <p>I promise that no matter what, my heart will always belong to you. You are my home, my peace, my little babygirl. You are the one I want to share every laugh, every dream, every heartbeat with.</p>
+    <p>I don’t know what the future holds, but I do know this, my love for you is endless. If you can find it in your heart to give us one more chance, I will spend the rest of my life making sure you never regret it. And even if you can’t, I will always carry the love we shared, the memories we built, and the hope that one day, you will know how deeply, truly, and completely I love you. Could write more even a book I can, but I guess you dont even read this, may be, but I'm stopping here. Let's build the future we promised each other, if we can't, its shame on us, but please give my babygirl, home, sweetgirl, my bestfriend back.</p>
+    <p class="signature">Always and forever,<br>Bharath.</p>
+    <div class="pnum">Page 6 of 6</div>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  I promise I’ll try proving you the whole future that<br>
+  I’ll be your safe place and your home. Please let me be your home, atleast as a person.
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('in-view');
+      observer.unobserve(entry.target);
+    }
+  });
+},{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
